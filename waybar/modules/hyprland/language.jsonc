@@ -1,0 +1,11 @@
+{
+	"hyprland/language": {
+		"format": "󰌌 {short}"
+		// "format-<lang>":
+		// "keyboard-name":
+		// "menu":
+		// "menu-file":
+		// "menu-actions":
+		// "expand":
+	}
+}

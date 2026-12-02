@@ -1,0 +1,161 @@
+/* ==========================================================================
+   Optional modules and state coverage added on top of stock mechabar.
+
+   Everything in this file is purely visual. To roll the extra modules back,
+   remove the last @import in style.css and remove their entries from
+   config.jsonc. No stock module depends on this file.
+   ========================================================================== */
+
+/*----------------
+    notifications
+----------------*/
+
+#custom-notification {
+  min-width: 28px;
+  padding: 0;
+  background: transparent;
+}
+#custom-notification:hover {
+  background-color: @hover-bg;
+}
+#custom-notification.notification {
+  color: #bb9af7; /* Tokyo Night purple */
+}
+#custom-notification.none {
+  color: @hover-fg;
+}
+
+/*----------------
+    power menu
+----------------*/
+
+/* scripts/notification-hover.py puts a transparent hover target over the
+   bell and assumes the button to its right is exactly 45px wide. The glyph
+   alone is narrower, and the old padding made the width depend on the font,
+   so give it a fixed width to keep the hover target aligned. */
+#custom-power_menu {
+  min-width: 45px;
+  padding: 0;
+}
+
+/*----------------
+    privacy indicators
+----------------*/
+
+#privacy {
+  background-color: @tray;
+  padding: 0 4px;
+}
+#privacy-item {
+  color: @warning;
+}
+#privacy-item.screenshare {
+  color: @critical;
+}
+#privacy-item.audio-in {
+  color: @warning;
+}
+
+/*-----------------------
+    systemd failed units
+-----------------------*/
+
+#systemd-failed-units {
+  background-color: @tray;
+  padding: 0 6px;
+  color: @warning;
+}
+#systemd-failed-units.degraded {
+  color: @critical;
+}
+
+/*-------
+    tray
+-------*/
+
+#tray {
+  background-color: @tray;
+  padding: 0 6px;
+}
+#tray > .needs-attention {
+  color: @critical;
+}
+
+/*------------------
+    workspace icons
+------------------*/
+
+#workspaces button.urgent label {
+  color: @critical;
+}
+#workspaces button.empty label {
+  color: @hover-fg;
+}
+
+/*------------------------
+    window metadata drawer
+------------------------*/
+
+#language {
+  margin-left: 12px;
+  color: @hover-fg;
+  font-weight: normal;
+}
+#submap {
+  margin-left: 12px;
+  color: @accent;
+  font-weight: normal;
+}
+
+/*----------------
+    state coverage
+----------------*/
+
+#network.disconnected,
+#network.disabled {
+  color: @warning;
+}
+#bluetooth.disabled,
+#bluetooth.off {
+  color: @hover-fg;
+}
+#bluetooth.discoverable,
+#bluetooth.discovering,
+#bluetooth.pairable {
+  color: @accent;
+}
+#mpris.stopped {
+  color: @hover-fg;
+}
+#battery.full,
+#battery.plugged {
+  color: @charging;
+}
+#idle_inhibitor.activated {
+  color: @accent;
+}
+#custom-system_update.offline,
+#custom-system_update.none {
+  color: @hover-fg;
+}
+#custom-system_update.updates {
+  color: @warning;
+}
+
+/*----------------
+    network speed
+----------------*/
+
+/* custom/net_speed leads the center tray block, before the Wi-Fi icon and
+   Bluetooth. It shares the tray background and the normal text color so it
+   blends into the group instead of turning into another separate pill. */
+#custom-net_speed {
+  background-color: @tray;
+  /* No right padding here: the network module's 4px left padding is enough
+     to give the rate roughly the same one-space gap the temperature icon has
+     to its value. */
+  padding: 0 12px 0 4px;
+}
+#custom-net_speed.disconnected {
+  color: @hover-fg;
+}

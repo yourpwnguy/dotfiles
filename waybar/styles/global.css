@@ -1,0 +1,66 @@
+* {
+  color: @main-fg;
+}
+
+.module {
+  margin-bottom: -1px;
+}
+
+#waybar {
+  /* background-color: @outline; */
+  background-color: transparent;
+  /* background-color: rgba(78, 78, 78, 3); */
+}
+
+#waybar > box {
+  /* margin: 4px; */
+  /* background-color: @main-bg; */
+  background-color: rgba(17, 17, 29, 0.9);
+}
+
+button {
+  border-radius: 16px;
+  min-width: 16px;
+  padding: 0 10px;
+}
+button:hover {
+  background-color: @hover-bg;
+  color: @hover-fg;
+}
+
+tooltip {
+  border: 2px solid @main-br;
+  border-radius: 10px;
+  background-color: @main-bg;
+}
+tooltip > box {
+  padding: 0 6px;
+}
+
+/* Tray context menus, in the same Tokyo Night Dark palette as the
+   notification panel.
+   style.css resets every widget with `all: initial`, so without these rules
+   GTK draws the menu with no background and the labels turn into white text
+   floating on the desktop. */
+menu {
+  background-color: #1a1b26;
+  border: 2px solid #3b4261;
+  border-radius: 10px;
+  padding: 4px;
+  color: #c0caf5;
+}
+menu menuitem {
+  padding: 4px 8px;
+  border-radius: 6px;
+  color: #c0caf5;
+}
+menu menuitem:hover {
+  background-color: #292e42;
+  color: #c0caf5;
+}
+menu menuitem:disabled {
+  color: #565f89;
+}
+menu separator {
+  background-color: #3b4261;
+}

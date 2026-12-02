@@ -1,0 +1,13 @@
+{
+	"systemd-failed-units": {
+		"format": "󰒋 {nr_failed}",
+		// "format-ok":
+		"user": true,
+		"system": true,
+		"hide-on-ok": true
+		// "menu":
+		// "menu-file":
+		// "menu-actions":
+		// "expand":
+	}
+}

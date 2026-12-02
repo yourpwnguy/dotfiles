@@ -1,0 +1,15 @@
+{
+	"group/window": {
+		"orientation": "horizontal",
+		"modules": [
+			"hyprland/window",
+			"hyprland/language"
+		],
+		"drawer": {
+			"transition-duration": 200,
+			"transition-left-to-right": false
+			// "children-class":
+			// "click-to-reveal":
+		}
+	}
+}

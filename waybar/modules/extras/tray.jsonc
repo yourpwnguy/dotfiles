@@ -1,0 +1,13 @@
+{
+	"tray": {
+		"icon-size": 14,
+		// "show-passive-items":
+		// "smooth-scrolling-threshold":
+		"spacing": 8,
+		// "reverse-direction":
+		// "on-update":
+		// "expand":
+		// "icons":
+		"cursor": true
+	}
+}

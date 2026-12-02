@@ -1,0 +1,112 @@
+# Loads in my color palette
+include color.conf
+# Gimmicks
+shell_integration no-cursor
+enable_audio_bell no
+
+background_opacity 0.9
+# background_blur 1
+#dynamic_background opacity 0.8
+touch_scroll_multiplier 10
+# active_border_color #a9b1d6
+# active_border_color #a9b1d6
+# inactive_border_color #a9b1d6
+
+active_border_color #7AA2F7
+inactive_border_color #7AA2F7
+
+cursor_trail 1
+window_border_width 0.1pt
+bold_italic_font auto
+disable_ligatures never
+url_color #a9b1d6
+url_style straight
+
+# map ctrl+left neighboring_window left
+# map ctrl+right neighboring_window right
+# map ctrl+top neighboring_window up
+# map ctrl+down neighboring_window down
+
+map ctrl+f scroll_page_down
+map ctrl+b scroll_page_up
+map ctrl+/ show_scrollback
+
+map F1 copy_to_buffer a
+map F2 paste_from_buffer a
+map F3 copy_to_buffer b
+map F4 paste_from_buffer b
+
+cursor_shape          block
+cursor_underline_thickness 1
+cursor_blink_interval 0.8 ease-in
+cursor_shape_unfocused unchanged
+# enable_blinking_cursor yes
+cursor #ff69b4
+# cursor #FE789E
+# cursor #0DAECA
+# cursor_text_color background
+window_padding_width 17 20
+
+mouse_hide_wait 3.0
+detect_urls yes
+
+repaint_delay 5
+input_delay 5
+sync_to_monitor yes
+
+# enabled_layouts splits
+# map ctrl+= launch --location=hsplit
+# map ctrl+\ launch --location=vsplit
+
+# map ctrl+shift+z toggle_layout stack
+tab_bar_style hidden
+tab_powerline_style slanted
+inactive_tab_background #7AA2F7
+# active_tab_background #F38BA8
+active_tab_background #e06c75
+
+
+# inactive_tab_background #e06c75
+# inactive_tab_foreground #000000
+tab_bar_margin_color black
+
+# map ctrl+shift+enter new_window_with_cwd
+# map ctrl+shift+t new_tab_with_cwd
+
+# Splits
+# map f5 launch --location=hsplit
+# map f6 launch --location=vsplit
+# map f4 launch --location=split
+# map f7 layout_action rotate
+
+# map alt+1 goto_tab 1
+# map alt+2 goto_tab 2
+# map alt+3 goto_tab 3
+# map alt+4 goto_tab 4
+# map alt+5 goto_tab 5
+# map alt+6 goto_tab 6
+# map alt+7 goto_tab 7
+# map alt+8 goto_tab 8
+
+font_size 10
+# BEGIN_KITTY_FONTS
+# font_family      family="JetBrainsMono Nerd Font" style="Light"
+# font_family      family="Hack Nerd Font" style="Thin"
+# font_family      family="Iosevka Nerd Font" style="Regular"
+# font_family      family="Iosevka SS09 " style="Regular"
+# font_family      family="FantasqueSansM Nerd Font" style="Regular"
+# font_family      family="Maple Mono NF" style="ExtraLight"
+# font_family      family="MonoLisa Nerd Font Mono" style="Regular Italic"
+bold_font        auto
+italic_font      auto
+bold_italic_font auto
+# END_KITTY_FONTS
+
+modify_font cell_height 160%
+
+# jump to beginning and end of word
+# map ctrl+left send_text all \x1b\x62
+# map ctrl+right send_text all \x1b\x66
+# jump to beginning and end of line
+map alt+left send_text all \x01
+map alt+right send_text all \x05

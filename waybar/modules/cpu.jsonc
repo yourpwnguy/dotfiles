@@ -1,0 +1,28 @@
+{
+	"cpu": {
+		"interval": 1,
+		"format": "󰻠 {avg_frequency} GHz",
+		"format-alt": "󰍛 {usage}%",
+		// "format-warning": "󰀨 {usage}%",
+		// "format-critical": "󰀨 {usage}%",
+		// "format-icons":
+		"min-length": 10,
+		"max-length": 10,
+		// "align":
+		// "justify":
+		// "rotate":
+		"states": {
+			"warning": 75,
+			"critical": 90
+		},
+		// "on-click":
+		// "on-click-middle":
+		// "on-click-right":
+		// "on-update":
+		// "on-scroll-up":
+		// "on-scroll-down":
+		// "smooth-scrolling-threshold":
+		"tooltip-format": "CPU Usage: {usage}% | {avg_frequency} GHz"
+		// "expand":
+	}
+}

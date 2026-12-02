@@ -1,0 +1,122 @@
+/* ==========================================================================
+   Styling for scripts/notification-panel.py.
+
+   Waybar does not import this file. The panel loads it on its own and uses
+   the Tokyo Night Dark palette directly, so the notification UI keeps that
+   scheme even if the Waybar theme is changed later.
+
+   The panel is a plain list of cards with one small dismiss button per card.
+   There are no clear-all, DND or settings controls.
+   ========================================================================== */
+
+window {
+  background-color: transparent;
+}
+
+.notification-panel {
+  background-color: #1a1b26; /* Tokyo Night bg */
+  border: 1px solid #3b4261; /* Tokyo Night fg_gutter */
+  border-radius: 14px;
+  padding: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* The scrolled window and the list are separate GTK drawing surfaces. Their
+   backgrounds have to be opaque too, otherwise a transparent card lets the
+   desktop show through instead of the panel behind it. */
+.notification-scroll,
+.notification-list {
+  background-color: #1a1b26;
+}
+
+.notification-card {
+  margin-top: 3px;
+  margin-bottom: 5px;
+  margin-left: 2px;
+  margin-right: 2px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  background-color: #292e42; /* Tokyo Night bg_highlight */
+}
+
+/* Urgency is the only state we have, so it gets the only accent. The class
+   names are prefixed to avoid colliding with GTK's built-in `.critical`
+   style class, which would turn all the text in the card red. */
+.notification-card.notification-critical {
+  background-color: #3a2230; /* dark Tokyo Night red tint */
+  border-left: 3px solid #f7768e;
+}
+
+.notification-card.notification-low {
+  border-left: 3px solid #414868; /* Tokyo Night terminal_black */
+}
+
+.notification-app {
+  font-family: "Maple Mono Nf";
+  font-size: 11px;
+  color: #a9b1d6; /* Tokyo Night fg_dark, visible but still secondary */
+}
+
+.notification-summary {
+  font-family: "Maple Mono Nf";
+  font-size: 14px;
+  font-weight: bold;
+  color: #c0caf5; /* Tokyo Night fg */
+}
+
+.notification-body {
+  font-family: "Maple Mono Nf";
+  font-size: 13px;
+  color: #a9b1d6; /* Tokyo Night fg_dark */
+}
+
+.notification-empty {
+  font-family: "Maple Mono Nf";
+  font-size: 13px;
+  color: #565f89;
+  padding: 24px;
+}
+
+.notification-close {
+  min-width: 18px;
+  min-height: 18px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  background-image: none;
+  box-shadow: none;
+  color: #565f89;
+  font-family: "Maple Mono Nf";
+  font-size: 16px;
+}
+
+.notification-close:hover {
+  color: #f7768e;
+  background-color: #3b4261;
+}
+
+.notification-panel scrollbar {
+  background: transparent;
+  border: none;
+}
+
+.notification-panel scrollbar slider {
+  min-width: 6px;
+  min-height: 24px;
+  border-radius: 3px;
+  background-color: #3b4261;
+}
+
+.notification-panel scrollbar slider:hover {
+  background-color: #565f89;
+}
+
+.notification-panel scrollbar button {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+}

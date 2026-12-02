@@ -1,0 +1,7 @@
+# Python leaves these behind when the notification scripts import their
+# shared helper. They are build artifacts, not configuration.
+__pycache__/
+*.py[co]
+
+# Local scratch and the agent's working ledger, not part of the bar.
+.opencode/

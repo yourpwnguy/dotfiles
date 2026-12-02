@@ -1,0 +1,18 @@
+{
+	"custom/net_speed": {
+		// Waybar has no built-in throughput module, so this script samples
+		// the active interface's kernel counters once per second.
+		"exec": "~/.config/waybar/scripts/network-speed.sh",
+		"return-type": "json",
+		"interval": 1,
+		"format": "{}",
+		"tooltip": true
+		// "on-click":
+		// "on-click-middle":
+		// "on-click-right":
+		// "on-scroll-up":
+		// "on-scroll-down":
+		// "smooth-scrolling-threshold":
+		// "escape":
+	}
+}

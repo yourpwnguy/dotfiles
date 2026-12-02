@@ -1,0 +1,44 @@
+{
+	"hyprland/workspaces": {
+		// "active-only":
+		// "hide-active":
+		// "all-outputs":
+		"format": "{icon}",
+		"format-icons": {
+			"active": "",
+			"default": ""
+		},
+		"persistent-workspaces": {
+			"*": 5
+		},
+		// "persistent-only":
+		// "show-special":
+		// "special-visible-only":
+		// "sort-by":
+		// "window-rewrite":
+		// "window-rewrite-default":
+		// "format-window-separator":
+		"workspace-taskbar": {
+			// This is an alternative workspaces mode: it draws app icons
+			// instead of workspace glyphs. It looks great, but it makes the
+			// left block wider on busy workspaces. Flip enable to true to
+			// try it, or remove this block to go back to the stock look.
+			"enable": false,
+			"update-active-window": false,
+			"format": "{icon}",
+			"icon-size": 12,
+			"orientation": "horizontal",
+			"ignore-list": [ "kitty" ]
+			// "icon-theme":
+			// "reverse-direction":
+			// "active-window-position":
+			// "on-click-window":
+		},
+		// "move-to-monitor":
+		// "ignore-workspaces":
+		"on-scroll-up": "hyprctl dispatch workspace +1",
+		"on-scroll-down": "hyprctl dispatch workspace -1",
+		// "expand":
+		"cursor": true
+	}
+}

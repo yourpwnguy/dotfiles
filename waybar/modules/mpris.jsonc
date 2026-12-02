@@ -1,0 +1,36 @@
+{
+	"mpris": {
+		// "player":
+		// "ignored-players":
+		// "interval":
+		"format": "{player_icon} {dynamic}",
+		"format-paused": "{status_icon} <i>{dynamic}</i>",
+		"tooltip-format": "Playing: {title} - {artist}",
+		"tooltip-format-paused": "Paused: {title} - {artist}",
+		// "enable-tooltip-len-limits":
+		"on-click": "playerctl play-pause",
+		"on-click-middle": "playerctl previous",
+		"on-click-right": "playerctl next",
+		"player-icons": {
+			"default": "󰐊"
+		},
+		"status-icons": {
+			"paused": "󰏤"
+		},
+		"artist-len": 24,
+		// "album-len":
+		"title-len": 32,
+		"dynamic-len": 55,
+		"dynamic-order": [ "title", "artist" ],
+		"dynamic-importance-order": [ "title", "artist" ],
+		// "dynamic-separator":
+		// "truncate-hours":
+		"ellipsis": "…",
+		// "rotate":
+		// "min-length":
+		"max-length": 55
+		// "align":
+		// "justify":
+		// "expand":
+	}
+}

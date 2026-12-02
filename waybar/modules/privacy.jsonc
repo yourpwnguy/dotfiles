@@ -1,0 +1,22 @@
+{
+	"privacy": {
+		"icon-size": 12,
+		"icon-spacing": 6,
+		"transition-duration": 150,
+		"modules": [
+			{
+				"type": "screenshare",
+				"tooltip": true,
+				"tooltip-icon-size": 24
+			},
+			{
+				"type": "audio-in",
+				"tooltip": true,
+				"tooltip-icon-size": 24
+			}
+		],
+		// "ignore-monitor":
+		// "ignore":
+		// "expand":
+	}
+}

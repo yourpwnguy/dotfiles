@@ -1,0 +1,16 @@
+{
+	"custom/notification": {
+		// Dunst stays the notification daemon. This module only shows a bell
+		// and opens a read-only history panel on click.
+		//
+		// The panel is a separate GTK3 process (notification-panel.py) that
+		// asks dunstctl for history. Each card has a small x that removes
+		// that entry; there are no clear-all or DND controls.
+		"format": "{text}",
+		"exec": "~/.config/waybar/scripts/notification.sh",
+		"return-type": "json",
+		"interval": 2,
+		"tooltip": true,
+		"on-click": "~/.config/waybar/scripts/notification-panel.py"
+	}
+}
