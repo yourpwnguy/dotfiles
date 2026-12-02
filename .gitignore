@@ -1,0 +1,5 @@
+# Shell history can contain secrets, never commit it.
+.zsh_history
+.zhistory
+.bash_history
+.python_history
